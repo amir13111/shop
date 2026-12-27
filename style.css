@@ -1252,3 +1252,77 @@ textarea.form-control {
     font-weight: bold;
     transition: transform 0.2s;
 }
+
+/* استایل اصلی بنر */
+        .hero-banner {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d); /* یک گرادینت شیک و حرفه‌ای */
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); /* نسخه تیره و رسمی‌تر */
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-banner h1 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        /* کانتینر خدمات */
+        .services-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            max-width: 1000px;
+        }
+
+        /* کارت‌های هر خدمت */
+        .service-card {
+            background: rgba(255, 255, 255, 0.1); /* پس‌زمینه شیشه‌ای (Glassmorphism) */
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 20px 30px;
+            border-radius: 15px;
+            width: 250px;
+            transition: transform 0.3s ease, background 0.3s ease;
+            cursor: pointer;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px); /* حرکت به بالا هنگام هاور */
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .service-card h3 {
+            font-size: 1.1rem;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        /* دکمه مشاهده خدمات */
+        .btn-view {
+            margin-top: 40px;
+            padding: 12px 35px;
+            background-color: #fdbb2d;
+            color: #1a2a6c;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 30px;
+            transition: background 0.3s ease;
+        }
+
+        .btn-view:hover {
+            background-color: #ffffff;
+        }
+
+        /* ریسپانسیو برای موبایل */
+        @media (max-width: 768px) {
+            .hero-banner h1 { font-size: 1.8rem; }
+            .services-container { flex-direction: column; align-items: center; }
+            .service-card { width: 80%; }
+        }
